@@ -1,0 +1,37 @@
+[
+  {
+    "cropName": "Wheat",
+    "varieties": {
+      "HD-2967": {
+        "initialDays": 24,
+        "developmentDays": 70,
+        "midDays": 105,
+        "lateDays": 147,
+        "kcInitial": 0.5,
+        "kcDevelopment": 1.36,
+        "kcMid": 1.42,
+        "kcLate": 0.42
+      },
+      "PBW-621": {
+        "initialDays": 22,
+        "developmentDays": 71,
+        "midDays": 107,
+        "lateDays": 142,
+        "kcInitial": 0.5,
+        "kcDevelopment": 1.36,
+        "kcMid": 1.42,
+        "kcLate": 0.42
+      },
+      "PDW-314": {
+        "initialDays": 22,
+        "developmentDays": 71,
+        "midDays": 107,
+        "lateDays": 142,
+        "kcInitial": 0.5,
+        "kcDevelopment": 1.36,
+        "kcMid": 1.42,
+        "kcLate": 0.42
+      }
+    }
+  }
+]

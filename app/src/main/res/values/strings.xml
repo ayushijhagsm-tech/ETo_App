@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">ETo Predictor</string>
     <string name="str_back">Back</string>
     <string name="str_title">ETo Predictor</string>
@@ -21,4 +22,9 @@
     <string name="str_placeholder">--</string>
     <string name="str_mm_day">mm / day</string>
     <string name="default_web_client_id">437800228100-l21lec08ikreqhbi5a0qc0svukd9bt1e.apps.googleusercontent.com</string>
+    <string name="theme">Theme</string>
+
+    <!-- ✅ ADD THIS (VERY IMPORTANT) -->
+    <string name="location_placeholder">Lat: --  Lon: --</string>
+
 </resources>

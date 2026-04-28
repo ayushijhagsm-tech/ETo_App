@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Permissions -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Optional: declare GPS hardware (not required but good practice) -->
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
 
     <application
         android:allowBackup="true"
@@ -14,7 +20,7 @@
         android:theme="@style/Theme.EToPredictor"
         android:usesCleartextTraffic="true">
 
-        <!-- Splash Screen — LAUNCHER entry point -->
+        <!-- Splash Screen (Launcher) -->
         <activity
             android:name=".SplashActivity"
             android:exported="true"
@@ -25,15 +31,35 @@
             </intent-filter>
         </activity>
 
-        <!-- Main Screen — no longer the launcher -->
+        <!-- Main Screen -->
         <activity
             android:name=".MainActivity"
             android:exported="false" />
 
-        <activity android:name=".PredictActivity" />
-        <activity android:name=".ParameterSelectActivity" />
-        <activity android:name=".LoginActivity" android:exported="false" />
-        <activity android:name=".SignupActivity" android:exported="false" />
+        <!-- Farm Input -->
+        <activity
+            android:name=".FarmInputActivity"
+            android:exported="false" />
+
+        <!-- Parameter Selection -->
+        <activity
+            android:name=".ParameterSelectActivity"
+            android:exported="false" />
+
+        <!-- Prediction Screen -->
+        <activity
+            android:name=".PredictActivity"
+            android:exported="false" />
+
+        <!-- Auth Screens -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
 
     </application>
+
 </manifest>
